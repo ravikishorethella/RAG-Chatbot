@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+langchain
+langchain-groq
+langchain-huggingface
+langchain-postgres
+langchain-classic
+psycopg[binary]
+python-dotenv
