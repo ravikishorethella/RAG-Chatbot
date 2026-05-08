@@ -17,6 +17,8 @@ app = FastAPI()
 origins = [
     "http://localhost:3000",
     "http://127.0.0.1:3000",
+    "https://rag-chatbot-rkthella.vercel.app", # Your frontend alias
+    "https://rag-chatbot-ravikishorethellas-projects.vercel.app", # Your default Vercel URL
     os.getenv("FRONTEND_URL", "*") # Falls back to * if not set
 ]
 
